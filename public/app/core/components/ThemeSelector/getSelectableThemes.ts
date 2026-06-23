@@ -12,6 +12,11 @@ export function getSelectableThemes() {
     'sapphiredusk',
     'tron',
     'gloom',
+    'ocean_depths',
+    'sunrise_blush',
+    'midnight_forest',
+    'synthwave',
+    'zen',
   ];
 
   if (getFeatureFlagClient().getBooleanValue(FlagKeys.GrafanaVisualDesignRefresh, false)) {

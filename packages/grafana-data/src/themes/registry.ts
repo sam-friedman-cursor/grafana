@@ -10,7 +10,10 @@ import gildedgrove from './themeDefinitions/gildedgrove.json';
 import gloom from './themeDefinitions/gloom.json';
 import mars from './themeDefinitions/mars.json';
 import matrix from './themeDefinitions/matrix.json';
+import midnight_forest from './themeDefinitions/midnight_forest.json';
+import ocean_depths from './themeDefinitions/ocean_depths.json';
 import sapphiredusk from './themeDefinitions/sapphiredusk.json';
+import sunrise_blush from './themeDefinitions/sunrise_blush.json';
 import synthwave from './themeDefinitions/synthwave.json';
 import tritanopia_dark from './themeDefinitions/tritanopia_dark.json';
 import tritanopia_light from './themeDefinitions/tritanopia_light.json';
@@ -36,7 +39,10 @@ const extraThemes: { [key: string]: unknown } = {
   gloom,
   mars,
   matrix,
+  midnight_forest,
+  ocean_depths,
   sapphiredusk,
+  sunrise_blush,
   synthwave,
   tritanopia_dark,
   tritanopia_light,

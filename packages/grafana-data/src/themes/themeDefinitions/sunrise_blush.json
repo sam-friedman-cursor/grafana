@@ -1,0 +1,50 @@
+{
+  "name": "Sunrise Blush",
+  "id": "sunrise_blush",
+  "colors": {
+    "mode": "light",
+    "text": {
+      "primary": "#3D2C2E",
+      "secondary": "#6B4F52",
+      "disabled": "#B8A0A3",
+      "link": "#E65100",
+      "maxContrast": "#1A0A0C"
+    },
+    "border": {
+      "weak": "#F0D4C8",
+      "medium": "#E8BFB0",
+      "strong": "#D4A090"
+    },
+    "primary": {
+      "main": "#E65100"
+    },
+    "secondary": {
+      "main": "#FFF0EB",
+      "text": "#6B4F52",
+      "border": "#F0D4C8"
+    },
+    "background": {
+      "canvas": "#FFF8F5",
+      "primary": "#FFF0EB",
+      "secondary": "#FFE4DB",
+      "elevated": "#FFFFFF"
+    },
+    "action": {
+      "hover": "#FFE4DB",
+      "selected": "#FFD4C8",
+      "selectedBorder": "#E65100",
+      "hoverOpacity": 0.1,
+      "focus": "#FFE4DB",
+      "disabledBackground": "#FFF0EB",
+      "disabledText": "#B8A0A3",
+      "disabledOpacity": 0.5
+    },
+    "gradients": {
+      "brandHorizontal": "linear-gradient(270deg, #FF7043 0%, #E65100 100%)",
+      "brandVertical": "linear-gradient(0.01deg, #FF7043 0.01%, #E65100 99.99%)"
+    },
+    "contrastThreshold": 3,
+    "hoverFactor": 0.03,
+    "tonalOffset": 0.2
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Ocean Depths",
+  "id": "ocean_depths",
+  "colors": {
+    "mode": "dark",
+    "border": {
+      "weak": "rgba(64, 196, 255, 0.12)",
+      "medium": "rgba(64, 196, 255, 0.20)",
+      "strong": "rgba(64, 196, 255, 0.30)"
+    },
+    "text": {
+      "primary": "#E3F2FD",
+      "secondary": "rgba(227, 242, 253, 0.75)",
+      "disabled": "rgba(227, 242, 253, 0.5)",
+      "link": "#40C4FF",
+      "maxContrast": "#FFFFFF"
+    },
+    "primary": {
+      "main": "#0288D1"
+    },
+    "secondary": {
+      "main": "#0D2137",
+      "text": "rgba(227, 242, 253, 0.75)",
+      "border": "rgba(64, 196, 255, 0.10)"
+    },
+    "background": {
+      "canvas": "#0A1929",
+      "primary": "#0D2137",
+      "secondary": "#132F4C",
+      "elevated": "#132F4C"
+    },
+    "action": {
+      "hover": "rgba(64, 196, 255, 0.16)",
+      "selected": "rgba(64, 196, 255, 0.12)",
+      "selectedBorder": "#40C4FF",
+      "focus": "rgba(64, 196, 255, 0.16)",
+      "hoverOpacity": 0.08,
+      "disabledText": "rgba(227, 242, 253, 0.5)",
+      "disabledBackground": "rgba(64, 196, 255, 0.08)",
+      "disabledOpacity": 0.38
+    },
+    "gradients": {
+      "brandHorizontal": "linear-gradient(270deg, #0288D1 0%, #40C4FF 100%)",
+      "brandVertical": "linear-gradient(0.01deg, #0288D1 0.01%, #40C4FF 99.99%)"
+    },
+    "contrastThreshold": 3,
+    "hoverFactor": 0.03,
+    "tonalOffset": 0.15
+  }
+}

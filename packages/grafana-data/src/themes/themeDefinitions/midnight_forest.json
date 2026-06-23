@@ -1,0 +1,50 @@
+{
+  "name": "Midnight Forest",
+  "id": "midnight_forest",
+  "colors": {
+    "mode": "dark",
+    "border": {
+      "weak": "rgba(76, 175, 80, 0.12)",
+      "medium": "rgba(76, 175, 80, 0.20)",
+      "strong": "rgba(76, 175, 80, 0.30)"
+    },
+    "text": {
+      "primary": "#E8F5E9",
+      "secondary": "rgba(232, 245, 233, 0.75)",
+      "disabled": "rgba(232, 245, 233, 0.5)",
+      "link": "#66BB6A",
+      "maxContrast": "#FFFFFF"
+    },
+    "primary": {
+      "main": "#2E7D32"
+    },
+    "secondary": {
+      "main": "#1B2E1B",
+      "text": "rgba(232, 245, 233, 0.75)",
+      "border": "rgba(76, 175, 80, 0.10)"
+    },
+    "background": {
+      "canvas": "#0D1F0D",
+      "primary": "#1B2E1B",
+      "secondary": "#243524",
+      "elevated": "#243524"
+    },
+    "action": {
+      "hover": "rgba(76, 175, 80, 0.16)",
+      "selected": "rgba(76, 175, 80, 0.12)",
+      "selectedBorder": "#66BB6A",
+      "focus": "rgba(76, 175, 80, 0.16)",
+      "hoverOpacity": 0.08,
+      "disabledText": "rgba(232, 245, 233, 0.5)",
+      "disabledBackground": "rgba(76, 175, 80, 0.08)",
+      "disabledOpacity": 0.38
+    },
+    "gradients": {
+      "brandHorizontal": "linear-gradient(270deg, #2E7D32 0%, #66BB6A 100%)",
+      "brandVertical": "linear-gradient(0.01deg, #2E7D32 0.01%, #66BB6A 99.99%)"
+    },
+    "contrastThreshold": 3,
+    "hoverFactor": 0.03,
+    "tonalOffset": 0.15
+  }
+}
