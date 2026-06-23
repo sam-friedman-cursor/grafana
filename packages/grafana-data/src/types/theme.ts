@@ -40,7 +40,9 @@ export interface GrafanaThemeCommons {
       md: number; // 4/3
       lg: number; // 1.5
     };
-    // TODO: Refactor to use size instead of custom defs
+    /**
+     * @deprecated Use `GrafanaTheme2.typography.h1`–`h6` instead (e.g. `theme.typography.h5.fontSize`).
+     */
     heading: {
       h1: string;
       h2: string;
