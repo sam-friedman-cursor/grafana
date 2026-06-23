@@ -149,9 +149,9 @@ Build a specific plugin: `yarn workspace @grafana-plugins/<name> dev`
 
 ### Prerequisites
 
-- **Node.js v24.x** (see `.nvmrc` for exact version). Use `nvm install` / `nvm use` to match.
-- **Go 1.25.7** (see `go.mod`). Pre-installed in the VM.
-- **Yarn 4.11.0** via corepack (bundled in `.yarn/releases/`). Run `corepack enable` if `yarn` is not found.
+- **Node.js**: the default `node` in the cloud VM is v22.x (pinned via an `/exec-daemon/node` shim at the front of `PATH`), which satisfies `package.json` `engines` (`>= 22 < 25`), so `corepack`/`yarn`/dev servers all work as-is. `.nvmrc` pins v24.11.0; note that `nvm use` alone will NOT switch the `node` command because the `/exec-daemon/node` shim shadows nvm — if you specifically need v24, prepend the nvm bin dir to `PATH` (e.g. `export PATH="$(nvm which 24.11.0 | xargs dirname):$PATH"`).
+- **Go** (version per `go.mod`, currently 1.26.x). The Go toolchain auto-downloads the pinned version on first build.
+- **Yarn 4.x** via corepack (bundled in `.yarn/releases/`). Run `corepack enable` if `yarn` is not found.
 - **GCC** required for CGo/SQLite compilation of the backend.
 
 ### Running services
